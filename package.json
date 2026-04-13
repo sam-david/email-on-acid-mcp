@@ -1,0 +1,23 @@
+{
+  "name": "email-on-acid-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for the Email on Acid API — email rendering tests, spam checks, and screenshot previews across email clients.",
+  "main": "dist/index.js",
+  "bin": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "email-on-acid", "email-testing"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.2"
+  }
+}
